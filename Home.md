@@ -59,3 +59,5 @@ Output:
 Abnormalities such us increase in blood pressure, decrease in pulse ox, abnormal ekg, rapid weight gain in congestive heart failure would alert the md's that the patients is heading into heart failure.   
 
 
+
+
